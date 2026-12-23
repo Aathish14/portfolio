@@ -1452,6 +1452,7 @@ function buildStickers(){
     stickerEls.push(b);
     stickerState[def.id]={ el:b, def, x:0, y:0, vx:0, vy:0, tilt:0, flying:false, userMoved:false,
       w: def.menu?76:def.w };
+    def.el=b; /* stickerClick handlers reference def.el (wiggle / dropCoinAt / sparkleBurst / pickUpCursor) */
     wireSticker(b, def);
   });
   placeStickers();
