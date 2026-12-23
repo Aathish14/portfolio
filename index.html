@@ -895,7 +895,7 @@ const ME = {
 };
 
 const STATS = [
-  { n: 4,    dec: 0, suffix: '',   label: 'featured projects' },
+  { n: 5,    dec: 0, suffix: '',   label: 'featured projects' },
   { n: 8.18, dec: 2, suffix: '',   label: 'CGPA' },
   { n: 1,    dec: 0, suffix: '',   label: 'AI/ML internship' },
 ];
@@ -905,26 +905,28 @@ const SKILLS = [
   'Rust', 'Time-Series Forecasting', 'Anomaly Detection',
 ];
 
-/* demo:true  → thumbnail is a placeholder; swap image + set demo:false later.
-   Forex ML keeps conservative research wording and has no link. */
+/* Forex ML keeps conservative research wording and has no link. */
 const WORK = [
   { id:'llm-trust',  name:'Enterprise LLM Trust Framework',
     line:'An evaluation framework for LLM responses: factuality, hallucination, safety, and comparative benchmarking.',
     link:'https://github.com/Aathish14/Enterprise-LLM-Trust-Framework',
-    image:'assets/work/demo-01.svg', demo:true },
+    image:'assets/work/llm-trust.webp', demo:false },
   { id:'finops',     name:'FinOps',
     line:'Cloud-cost forecasting and spend anomaly detection with Prophet and Isolation Forest.',
     link:'https://github.com/Aathish14/FinOps',
-    image:'assets/work/demo-02.svg', demo:true },
+    image:'assets/work/finops.webp', demo:false },
   { id:'forex-ml',   name:'Forex ML',
     line:'Researching ML reliability under distribution shift, concept drift, and market-regime change.',
-    link:'', image:'assets/work/demo-03.svg', demo:true },
+    link:'', image:'assets/work/forex-ml.webp', demo:false },
   { id:'natsort-rs', name:'natsort-rs',
     line:'A Rust natural-sorting library: behavioral compatibility, Unicode, and rigorous testing.',
     link:'https://github.com/Aathish14/natsort-rs',
-    image:'assets/work/demo-04.svg', demo:true },
-  /* ── add future projects here: name, line, link, image, demo:false ──
-     (the demo-05/06 SVGs are kept in assets/work/ as spare thumbnails) */
+    image:'assets/work/natsort-rs.webp', demo:false },
+  { id:'caf',        name:'Context Assembly Framework',
+    line:'Governed AI instruction orchestration — from business requirements to production-ready LLM inputs.',
+    link:'https://github.com/Aathish14/CAF---Context-Assembly-Framework',
+    image:'assets/work/caf.webp', demo:false },
+  /* ── add future projects here: name, line, link, image, demo:false ── */
   { id:'secret', name:'secret.txt', secret:true },
 ];
 
