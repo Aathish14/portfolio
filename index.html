@@ -954,7 +954,7 @@ const rnd = (a,b) => a + Math.random()*(b-a);
    SOUND — tiny 8-bit blips, created on first gesture
    ===================================================================== */
 const SND = {
-  ctx: null, on: true,
+  ctx: null, on: true, master: 3,
   init(){ if(!this.ctx){ try{ this.ctx = new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} } if(this.ctx&&this.ctx.state==='suspended') this.ctx.resume(); },
   blip(freqs, type='square', len=0.06, vol=0.04){
     if(!this.on || !this.ctx) return;
@@ -963,7 +963,7 @@ const SND = {
       const o = this.ctx.createOscillator(), g = this.ctx.createGain();
       o.type = type; o.frequency.value = f;
       const t = t0 + i*len;
-      g.gain.setValueAtTime(vol, t);
+      g.gain.setValueAtTime(vol * this.master, t);
       g.gain.exponentialRampToValueAtTime(0.0001, t + len*0.9);
       o.connect(g).connect(this.ctx.destination);
       o.start(t); o.stop(t + len);
