@@ -63,4 +63,4 @@ python -m http.server 8000
 
 ---
 
-© aathish · built with curiosity and too much coffee ☕
+© 2026 aathish · built with curiosity and too much coffee ☕
